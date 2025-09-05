@@ -8,3 +8,6 @@ node_modules
 /build/
 
 .tanstack
+
+routeTree.gen.ts
+source.generated.ts
